@@ -1,2 +1,1 @@
-# Jackie-
-I'm focused about my goal 
+# Jackie-i move forward with confidence 
